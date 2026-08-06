@@ -1,5 +1,3 @@
-# AI-Safety-Research-Encyclopedia
-A comprehensive research framework covering AI threat taxonomy, attribution, LLM security, and defensive methodologies.
 # AI Safety Research Encyclopedia
 
 > **Volume I — Foundations, Attribution, Literature, Threat Taxonomy, and Research Methodology**
